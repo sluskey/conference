@@ -72,15 +72,16 @@
         </div>
       </div>
 
-      <!-- 中間：7大章節快速切換 -->
-      <div class="hidden xl:flex items-center gap-1.5 text-sm">
-        <button onclick="goToSlide(0)" class="slide-nav-btn px-3 py-1 rounded-lg transition font-bold" data-idx="0">1.封面</button>
-        <button onclick="goToSlide(1)" class="slide-nav-btn px-3 py-1 rounded-lg transition font-bold" data-idx="1">2.校長特優</button>
-        <button onclick="goToSlide(2)" class="slide-nav-btn px-3 py-1 rounded-lg transition font-bold" data-idx="2">3.閱讀心得19篇</button>
-        <button onclick="goToSlide(3)" class="slide-nav-btn px-3 py-1 rounded-lg transition font-bold" data-idx="3">4.國際與借閱</button>
-        <button onclick="goToSlide(4)" class="slide-nav-btn px-3 py-1 rounded-lg transition font-bold" data-idx="4">5.AIBook觀課</button>
-        <button onclick="goToSlide(5)" class="slide-nav-btn px-3 py-1 rounded-lg transition font-bold" data-idx="5">6.AI展會與帳號</button>
-        <button onclick="goToSlide(6)" class="slide-nav-btn px-3 py-1 rounded-lg transition font-bold" data-idx="6">7.12月時程</button>
+      <!-- 中間：8大章節快速切換 -->
+      <div class="hidden xl:flex items-center gap-1 text-xs 2xl:text-sm">
+        <button onclick="goToSlide(0)" class="slide-nav-btn px-2.5 py-1 rounded-lg transition font-bold" data-idx="0">1.封面</button>
+        <button onclick="goToSlide(1)" class="slide-nav-btn px-2.5 py-1 rounded-lg transition font-bold" data-idx="1">2.校長特優</button>
+        <button onclick="goToSlide(2)" class="slide-nav-btn px-2.5 py-1 rounded-lg transition font-bold" data-idx="2">3.心得19篇</button>
+        <button onclick="goToSlide(3)" class="slide-nav-btn px-2.5 py-1 rounded-lg transition font-bold" data-idx="3">4.SR閱讀前測</button>
+        <button onclick="goToSlide(4)" class="slide-nav-btn px-2.5 py-1 rounded-lg transition font-bold" data-idx="4">5.國際與借閱</button>
+        <button onclick="goToSlide(5)" class="slide-nav-btn px-2.5 py-1 rounded-lg transition font-bold" data-idx="5">6.AIBook觀課</button>
+        <button onclick="goToSlide(6)" class="slide-nav-btn px-2.5 py-1 rounded-lg transition font-bold" data-idx="6">7.AI展會帳號</button>
+        <button onclick="goToSlide(7)" class="slide-nav-btn px-2.5 py-1 rounded-lg transition font-bold" data-idx="7">8.12月時程</button>
       </div>
 
       <!-- 右側：字體縮放、頁碼、全螢幕 -->
@@ -91,7 +92,7 @@
           <button onclick="adjustFont(0.08)" class="px-2.5 py-1 text-slate-200 hover:bg-slate-700 text-sm font-bold" title="放大文字">A+</button>
         </div>
         <span id="pageIndicator" class="text-sm font-mono px-3 py-1 rounded-lg bg-slate-800 text-amber-400 font-black border border-slate-700">
-          1 / 7
+          1 / 8
         </span>
         <button onclick="toggleFullscreen()" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 hover:bg-amber-400 transition text-sm font-black flex items-center gap-1.5 shadow-sm" title="切換全螢幕簡報 (快捷鍵: F)">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
@@ -101,7 +102,7 @@
     </div>
     <!-- 頂部進度條 -->
     <div class="w-full bg-slate-800 h-1.5 mt-2 rounded-full overflow-hidden">
-      <div id="progressBar" class="bg-gradient-to-r from-blue-500 via-amber-400 to-emerald-400 h-full transition-all duration-300" style="width: 14.3%;"></div>
+      <div id="progressBar" class="bg-gradient-to-r from-blue-500 via-amber-400 to-emerald-400 h-full transition-all duration-300" style="width: 12.5%;"></div>
     </div>
   </header>
 
@@ -140,7 +141,7 @@
           <div class="p-6 md:p-7 rounded-2xl bg-emerald-500/10 border-2 border-emerald-400/40 space-y-2">
             <div class="text-xl md:text-2xl text-emerald-400 font-black">✈️ 閱讀與國際</div>
             <div class="text-2xl md:text-3xl font-black text-white">日本旅行35人 ✕ 錦客60人</div>
-            <div class="text-lg md:text-xl text-slate-200">美日視訊交流、四樓藏書區12月初開放</div>
+            <div class="text-lg md:text-xl text-slate-200">國七 SR 閱讀前測出爐、四樓12月初開放</div>
           </div>
           <div class="p-6 md:p-7 rounded-2xl bg-blue-500/10 border-2 border-blue-400/40 space-y-2">
             <div class="text-xl md:text-2xl text-blue-400 font-black">🤖 AI科技前導</div>
@@ -245,6 +246,78 @@
             <span class="text-2xl">💐</span>
             <span>感謝指導老師：<strong class="text-white">龐靜儀、賴于靜、李慧娟、張鳳翔 老師</strong></span>
           </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 3 (NEW): SR 閱讀理解測驗前測成果 ==================== -->
+    <div class="slide flex-col justify-center">
+      <div class="w-full h-full flex flex-col justify-between space-y-5">
+        <!-- 頂部標題列 -->
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-slate-700 pb-3">
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-black text-white flex items-center gap-3">
+            <span>📚</span>
+            115學年度 SR 閱讀理解測驗前測成果出爐！
+          </h2>
+          <span class="px-5 py-1.5 rounded-full bg-amber-400 text-slate-950 text-lg font-black shadow-lg">
+            🏆 去年榮獲國中組最佳進步獎
+          </span>
+        </div>
+
+        <!-- 中央滿版三大重點卡片 -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 flex-1 items-stretch">
+          <!-- 左側大重點 (佔7欄) -->
+          <div class="lg:col-span-7 flex flex-col justify-between gap-5">
+            <!-- 測驗簡介 -->
+            <div class="p-6 md:p-7 rounded-3xl bg-gradient-to-br from-blue-950/70 to-slate-900 border-2 border-blue-400/50 space-y-3 flex-1 flex flex-col justify-center">
+              <div class="flex items-center gap-3">
+                <span class="px-4 py-1 rounded-xl bg-blue-500 text-white text-lg font-black">台師大心測中心研發</span>
+                <span class="text-xl md:text-2xl font-black text-blue-300">SR（Screening Reading）測驗</span>
+              </div>
+              <p class="text-xl md:text-2xl text-slate-100 leading-relaxed font-medium">
+                為大型閱讀理解測驗，能協助精準了解學生目前的閱讀理解能力與表現情形，作為教師<strong class="text-amber-300">掌握學生閱讀程度、診斷學習需求及規劃後續教學</strong>的重要參考！
+              </p>
+            </div>
+
+            <!-- 施測班級與感謝 -->
+            <div class="p-6 md:p-7 rounded-3xl bg-gradient-to-br from-emerald-950/60 to-slate-900 border-2 border-emerald-400/50 space-y-3 flex-1 flex flex-col justify-center">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-2xl md:text-3xl font-black text-emerald-400">🏫 施測班級：七年級 701～712 班</span>
+                <span class="px-4 py-1 rounded-xl bg-emerald-400 text-slate-950 text-lg font-black">前測圓滿完成</span>
+              </div>
+              <p class="text-xl md:text-2xl text-slate-100 leading-relaxed font-medium">
+                特別感謝 <strong class="text-amber-300 underline decoration-amber-400/60 underline-offset-4">王思樺 老師</strong> 的大力協助，慷慨提供課堂時間讓學生順利完成施測！
+              </p>
+            </div>
+          </div>
+
+          <!-- 右側榮譽與行動呼籲 (佔5欄) -->
+          <div class="lg:col-span-5 flex flex-col justify-between gap-5">
+            <!-- 最佳進步獎榮譽卡 -->
+            <div class="p-7 rounded-3xl bg-gradient-to-br from-amber-500/20 via-orange-500/15 to-slate-900 border-2 border-amber-400/70 shadow-2xl flex-1 flex flex-col justify-center items-center text-center space-y-3">
+              <div class="text-5xl md:text-6xl">🏆</div>
+              <div class="text-xl md:text-2xl text-amber-300 font-black">本校榮耀實績</div>
+              <div class="text-3xl md:text-4xl font-black text-white leading-snug">
+                去年施測榮獲<br>
+                <span class="text-amber-400">「國中組 最佳進步獎」</span>
+              </div>
+              <div class="text-lg md:text-xl text-slate-200 font-bold">持續精進閱讀理解力，數據化助力教學！</div>
+            </div>
+
+            <!-- 歡迎至圖書館討論 -->
+            <div class="p-6 rounded-3xl bg-gradient-to-r from-indigo-950/80 to-purple-950/70 border-2 border-indigo-400/60 space-y-2">
+              <div class="text-xl md:text-2xl font-black text-indigo-300 flex items-center gap-2">
+                <span>💬</span> 歡迎導師與任課老師洽詢討論
+              </div>
+              <p class="text-lg md:text-xl text-slate-100 leading-relaxed font-medium">
+                若想了解班級或個別學生的前測數據，歡迎至圖書館找<strong class="text-amber-300">閱推老師</strong>討論，一起陪伴孩子提升閱讀理解能力！
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center text-lg md:text-xl font-bold text-slate-300">
+          🙏 感謝各位老師的支持與協助，讓測驗數據成為教學上的最強助力！
         </div>
       </div>
     </div>
